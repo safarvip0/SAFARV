@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Challenge League</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>Challenge League</h1>
+    <div class="scoreboard">
+      <span id="score">النقاط: 0</span> | <span id="level">المستوى: 1</span>
+    </div>
+    <div class="language-select">
+      <label>اختر اللغة: </label>
+      <select id="language">
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <div class="question-box">
+      <div id="question">...</div>
+      <div class="options" id="options"></div>
+      <div id="trivia"></div>
+    </div>
+    <audio id="correctSound" src="https://assets.mixkit.co/sfx/download/mixkit-video-game-mystery-alert-234.wav"></audio>
+    <audio id="wrongSound" src="https://assets.mixkit.co/sfx/download/mixkit-wrong-answer-fail-notification-946.wav"></audio>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

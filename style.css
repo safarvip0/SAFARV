@@ -1,0 +1,8 @@
+
+body { background: #1e1e2f; color:#fff; font-family:Arial, sans-serif; text-align:center; padding:20px; }
+.scoreboard { margin:10px 0; font-size:18px; }
+.question-box { background:#2e2e3f; padding:20px; border-radius:10px; margin:20px auto; width:90%; max-width:600px; }
+.options { display:flex; flex-direction: column; gap:10px; margin-top:15px; }
+.option-btn { background:#444; border:none; padding:10px; border-radius:5px; color:#fff; cursor:pointer; font-size:16px; transition: all .2s; }
+.option-btn:hover { background:gold; color:#000; transform: scale(1.03); }
+#trivia { margin-top:15px; font-style: italic; color: #ffd700; }

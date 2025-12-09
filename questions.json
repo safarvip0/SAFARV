@@ -1,0 +1,13 @@
+
+[
+  {"q_ar":"ما هو أطول نهر في العالم؟","q_en":"What is the longest river in the world?","options_ar":["النيل","الأمازون","اليانغتسي","الدانوب"],"options_en":["Nile","Amazon","Yangtze","Danube"],"correct":0,"trivia_ar":"النيل أطول نهر.","trivia_en":"Nile is the longest river."},
+  {"q_ar":"كم عدد قارات العالم؟","q_en":"How many continents are there?","options_ar":["5","6","7","8"],"options_en":["5","6","7","8"],"correct":2,"trivia_ar":"العالم له 7 قارات.","trivia_en":"There are 7 continents."},
+  {"q_ar":"من هو مخترع المصباح الكهربائي؟","q_en":"Who invented the electric bulb?","options_ar":["غراهام بيل","إديسون","نيوتن","أينشتاين"],"options_en":["Graham Bell","Edison","Newton","Einstein"],"correct":1,"trivia_ar":"إديسون اخترع المصباح.","trivia_en":"Edison invented the bulb."},
+  {"q_ar":"ما هي عاصمة اليابان؟","q_en":"What is the capital of Japan?","options_ar":["أوساكا","كيوتو","طوكيو","هيروشيما"],"options_en":["Osaka","Kyoto","Tokyo","Hiroshima"],"correct":2,"trivia_ar":"طوكيو هي العاصمة.","trivia_en":"Tokyo is the capital."},
+  {"q_ar":"ما هو الكوكب الأحمر؟","q_en":"Which planet is Red Planet?","options_ar":["عطارد","الزهرة","المريخ","المشتري"],"options_en":["Mercury","Venus","Mars","Jupiter"],"correct":2,"trivia_ar":"المريخ أحمر.","trivia_en":"Mars is red."},
+  {"q_ar":"في أي قارة تقع مصر؟","q_en":"Which continent is Egypt?","options_ar":["آسيا","أوروبا","أفريقيا","أمريكا الجنوبية"],"options_en":["Asia","Europe","Africa","South America"],"correct":2,"trivia_ar":"مصر في إفريقيا.","trivia_en":"Egypt is in Africa."},
+  {"q_ar":"ما الحيوان الذي يُلقب بملك الغابة؟","q_en":"Which animal is King of Jungle?","options_ar":["النمر","الأسد","الفيل","النسر"],"options_en":["Tiger","Lion","Elephant","Eagle"],"correct":1,"trivia_ar":"الأسد ملك الغابة.","trivia_en":"Lion is King of Jungle."},
+  {"q_ar":"أين يقع برج إيفل؟","q_en":"Where is Eiffel Tower?","options_ar":["لندن","باريس","روما","مدريد"],"options_en":["London","Paris","Rome","Madrid"],"correct":1,"trivia_ar":"في باريس.","trivia_en":"In Paris."},
+  {"q_ar":"ما هي عاصمة المملكة المتحدة؟","q_en":"Capital of UK?","options_ar":["إدنبرة","دبلن","لندن","مدريد"],"options_en":["Edinburgh","Dublin","London","Madrid"],"correct":2,"trivia_ar":"لندن.","trivia_en":"London."},
+  {"q_ar":"كم عدد ساعات اليوم؟","q_en":"How many hours in a day?","options_ar":["20","22","24","26"],"options_en":["20","22","24","26"],"correct":2,"trivia_ar":"24 ساعة.","trivia_en":"24 hours."}
+]
